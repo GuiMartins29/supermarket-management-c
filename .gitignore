@@ -1,0 +1,13 @@
+# Executáveis gerados pela compilação
+supermercado
+supermercado.exe
+*.o
+*.out
+
+# Ficheiros de dados criados pelo programa ao correr
+*.dat
+tipos_produtos.txt
+
+# Editor e sistema
+.vscode/
+.DS_Store
