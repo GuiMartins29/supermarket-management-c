@@ -109,7 +109,7 @@ void editarItensVenda(Venda* venda, ItemVenda** listaItens, Produto* listaProdut
         ItemVenda* antAlvo = NULL;
 
         while (atual != NULL) {
-            if (atual->codigoVenda == venda->codigoVenda && atual->codigoProduto == codProd) {
+            if (atual->codigoVenda == venda->codigoVenda && atual->codigoProduto == (unsigned int)codProd) {
                 alvo = atual;    // Encontra a posição o item (venda) 
 				antAlvo = ant;   // Guarda a posição do item anterior para depois poder remover o item caso seja necessário
                 break;

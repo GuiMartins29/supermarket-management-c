@@ -59,7 +59,11 @@ void lerString(char* dest, int tam) { // Lê uma string introduzida e limpa o En
 
 void limparEcra() { // Apaga tudo oque está na consola para limpar o ecrã
 
-    system("cls");
+#ifdef _WIN32
+    system("cls");   // Windows
+#else
+    system("clear"); // macOS e Linux
+#endif
 }
 
 
